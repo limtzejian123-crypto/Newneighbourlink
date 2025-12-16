@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F7F3FB">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/txtVolunteerTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volunteer Tasks"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1E1E1E" />
+
+    <TextView
+        android:id="@+id/txtVolunteerSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tasks you have accepted (within 5km)"
+        android:textSize="13sp"
+        android:textColor="#6B6B6B"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Filter Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="12dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAccepted"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:text="Accepted"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:layout_marginEnd="8dp"
+            app:cornerRadius="22dp"
+            app:backgroundTint="#6A5ACD"
+            android:textColor="#FFFFFF"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCompleted"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:text="Completed"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            app:cornerRadius="22dp"
+            app:backgroundTint="#E5E0F7"
+            android:textColor="#6A5ACD"/>
+    </LinearLayout>
+
+    <!-- Content container -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerVolunteer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="12dp"/>
+
+        <!-- Empty state -->
+        <TextView
+            android:id="@+id/txtEmptyVolunteer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No tasks here yet."
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:visibility="gone"/>
+    </FrameLayout>
+
+</LinearLayout>

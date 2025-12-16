@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <!-- HOME -->
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.newneighbourlink.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <!-- HELP REQUESTS -->
+    <fragment
+        android:id="@+id/navigation_requests"
+        android:name="com.example.newneighbourlink.ui.requests.RequestsFragment"
+        android:label="Help Requests" />
+
+    <!-- VOLUNTEER -->
+    <fragment
+        android:id="@+id/navigation_volunteer"
+        android:name="com.example.newneighbourlink.ui.volunteer.VolunteerFragment"
+        android:label="Volunteer Tasks" />
+
+    <!-- ✅ COMMUNITY EVENTS -->
+    <fragment
+        android:id="@+id/navigation_events"
+        android:name="com.example.newneighbourlink.ui.events.EventsFragment"
+        android:label="Community Events" />
+
+    <!-- REWARDS -->
+    <fragment
+        android:id="@+id/navigation_rewards"
+        android:name="com.example.newneighbourlink.ui.rewards.RewardFragment"
+        android:label="Rewards" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.newneighbourlink.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+
+</navigation>

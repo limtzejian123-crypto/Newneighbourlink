@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Newneighbourlink"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Brand colors -->
+        <item name="colorPrimary">#6B56A5</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">#B9A7E5</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+</resources>
